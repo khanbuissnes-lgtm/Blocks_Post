@@ -1,0 +1,277 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    
+}
+#header{
+    display: flex;
+    padding-left: 780px;
+    padding-top: 20px;
+    gap: 20px;
+}
+#headerlogo{
+    display: flex;
+ margin-left: 10px;
+    gap: 20px;
+    padding-top: 20px;
+}
+#logo{
+    color: #3399cc;
+font-weight: 120;
+padding-left: 10px;
+
+}
+#logo1{
+    color: #3399cc;
+font-weight: 120;
+
+}
+#heading{
+    font-size: 25px;
+ font-weight: 100;
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: gray;
+    border: none;
+    text-decoration: none;
+}
+
+#banner{
+    margin-top: 25px;
+    height: 200px;
+    width: 100%;
+}
+#banner1{
+    height: 200px;
+    width: 100%;
+}
+#banner{
+background-image: url("./img/hero.jpg");
+    background-size: cover;       /* Makes image cover the entire banner */
+    background-position: center;  /* Centers the image */
+    background-repeat: no-repeat; /* Prevents repeating */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 200px;
+    
+
+}
+.search{
+    height: 40px;
+    width: 300px;
+    border: none;
+    padding-left: 10px;
+
+}
+.search1{
+    height: 40px;
+    width: 70px;
+    border: none;
+    /* padding-left: 10px; */
+background-color: #009999;
+
+}
+#icon{
+    font-size: 15px;
+    color: aliceblue;
+}
+.photo{
+    color: #009999;
+    padding: 17px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.parent{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 30px;
+    gap: 40px;
+    margin-left: 0px;
+
+}
+.img{
+    width: 280px;
+}
+img{
+    width: 300px;
+    height: 150px;
+    border-radius: 5%;
+}
+pre{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 100;
+    color: grey;
+    padding-top: 3px;
+}
+.butt{
+    padding: 40px;
+    display: flex;
+    gap: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.butt2{
+display: flex;
+    gap: 15px;
+    
+}
+#button1{
+    width: 180px;
+    height: 50px;
+     border: none;
+    border-radius: 7px;
+    color: aliceblue;
+     background-color: #009999;
+     font-size: 20px;
+}
+#button2{
+    /* margin-left: 300px; */
+    width: 50px;
+    height: 50px;
+    background-color: #009999;
+    border: none;
+    border-radius: 7px;
+    color: aliceblue;
+    font-size: 20px;
+}
+#button3{
+    
+    width: 50px;
+    height: 50px;
+    background-color: #c5c5c5;
+     border: none;
+    border-radius: 7px;
+    color: rgb(85, 85, 85);
+    font-size: 20px;
+}
+#button4{
+    
+    width: 50px;
+    height: 50px;
+     border: none;
+    border-radius: 7px;
+   
+  font-size: 20px;
+     background-color: #c5c5c5;
+      color: rgb(85, 85, 85);
+}
+#button5{
+    
+    width: 50px;
+    height: 50px;
+     border: none;
+    border-radius: 7px;
+   font-size: 20px;
+     background-color: #c5c5c5;
+      color: rgb(85, 85, 85);
+}
+#button6{
+    /* margin-left: 500px; */
+     width: 180px;
+    height: 50px;
+    border: none;
+    border-radius: 7px;
+    color: aliceblue;
+     background-color: #009999;
+    font-size: 20px;
+}
+.footer1{
+    background-color: #cccccc;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+.logos{
+    display: flex;
+}
+.ftext3{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.ftext2{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+}
+.ftext1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+}
+#ftext1{
+    color: #007979;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+#ftext1p{
+    color: #424242;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#ftext2{
+    color: #007979;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.link1{
+    color: #424242;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.logos{
+    display: flex;
+    gap: 10px;
+}
+.log1{
+    background-color: aliceblue;
+    padding: 5px;
+    border-radius: 3px;
+    color: #5e5e5e;
+}
+.log2{
+    background-color: aliceblue;
+    padding: 5px;
+     border-radius: 3px;
+     color: #5e5e5e;
+}
+.log3{
+    background-color: aliceblue;
+    padding: 5px;
+     border-radius: 3px;
+     color: #5e5e5e;
+}
+.log4{
+    background-color: aliceblue;
+    padding: 5px;
+     border-radius: 3px;
+     color: #5e5e5e;
+}
+.logos1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #747474;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    gap: 10px;
+}
+.footer2{
+     background-color: #cccccc;
+     padding: 40px;
+     display: flex;
+     justify-content: space-between;
+     
+}
+.ff1{
+    padding-left: 70px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #505050;
+}
+.ff2{
+    padding-right: 70px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #505050;
+}
