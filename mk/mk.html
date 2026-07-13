@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Do You Love Me? ❤️</title>
+  <meta name="description" content="A romantic proposal, made just for you." />
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="mk.css" />
+</head>
+<body>
+<script src="mk.js"></script>
+  <!-- ============================================= -->
+  <!-- CUSTOM CURSOR                                  -->
+  <!-- ============================================= -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="cursor-sparkle-container" id="cursorSparkles"></div>
+
+  <!-- ============================================= -->
+  <!-- ANIMATED BACKGROUND LAYERS                     -->
+  <!-- ============================================= -->
+  <div class="animated-bg"></div>
+  <div class="bg-image-layer"></div>
+  <div class="bg-overlay"></div>
+
+  <!-- Floating hearts / petals / sparkles container (populated by JS) -->
+  <div class="floating-elements" id="floatingElements" aria-hidden="true"></div>
+
+  <!-- ============================================= -->
+  <!-- FIREWORKS / CONFETTI CANVAS (hidden until YES) -->
+  <!-- ============================================= -->
+  <canvas id="fireworksCanvas" class="fireworks-canvas"></canvas>
+  <div class="confetti-container" id="confettiContainer" aria-hidden="true"></div>
+
+  <!-- ============================================= -->
+  <!-- MUSIC PLAYER FLOATING BUTTON                   -->
+  <!-- ============================================= -->
+  <div class="music-player">
+    <audio id="bgMusic" src="assets/music.mp3" loop preload="none"></audio>
+    <button id="musicToggle" class="music-btn" aria-label="Play background music">
+      <svg class="icon-note" viewBox="0 0 24 24" width="22" height="22">
+        <path fill="currentColor" d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/>
+      </svg>
+      <span class="music-ring"></span>
+    </button>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- MAIN PROPOSAL VIEW                             -->
+  <!-- ============================================= -->
+  <main id="mainView" class="main-view">
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-glow"></div>
+
+      <div class="ring-wrapper fade-in-up">
+        <div class="ring-glow-pulse"></div>
+        <img src="D:\programming folder\mk\ring.png" alt="A sparkling diamond engagement ring" class="ring-image" />
+        <div class="ring-sparkles">
+          <span class="spark s1">✨</span>
+          <span class="spark s2">✨</span>
+          <span class="spark s3">✨</span>
+          <span class="spark s4">✨</span>
+        </div>
+      </div>
+
+      <h1 class="hero-title fade-in-up delay-1">Do you Love Me? <span class="heartbeat-emoji">❤️</span></h1>
+
+      <p class="hero-subtitle fade-in-up delay-2">
+        Every moment with you has been magical.<br />
+        I want to spend forever creating memories with you.
+      </p>
+
+      <!-- ============ PROPOSAL CARD / BUTTONS ============ -->
+      <div class="proposal-card glass fade-in-up delay-4" id="proposalCard">
+        <p class="proposal-question">So, my love... what do you say?</p>
+        <div class="button-row">
+          <button class="btn-yes" id="yesBtn">
+            <span class="btn-yes-text">Yes, For sure! 💍</span>
+            <span class="btn-glow-ring"></span>
+          </button>
+          <button class="btn-no" id="noBtn">No 😅</button>
+        </div>
+      </div>
+
+      <!-- ============ LOVE LETTER TRIGGER ============ -->
+      <button class="letter-trigger fade-in-up delay-4" id="letterTrigger">
+        📜 Read My Letter
+      </button>
+
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <p>Made with <span class="footer-heart">❤️</span> just for you.</p>
+    </footer>
+  </main>
+
+  <!-- ============================================= -->
+  <!-- LOVE LETTER MODAL                               -->
+  <!-- ============================================= -->
+  <div class="modal-overlay" id="letterModal">
+    <div class="modal glass">
+      <button class="modal-close" id="letterClose" aria-label="Close letter">&times;</button>
+      <div class="modal-header">
+        <span class="modal-seal">💌</span>
+        <h3>To My Love</h3>
+      </div>
+      <div class="modal-body">
+        <p class="typewriter-text" id="typewriterText"></p>
+        <span class="typewriter-cursor" id="typewriterCursor">|</span>
+      </div>
+      <p class="modal-signature" id="modalSignature">— Yours, Always</p>
+    </div>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- SUCCESS SCREEN (shown after YES)               -->
+  <!-- ============================================= -->
+  <section class="success-screen" id="successScreen">
+    <div class="success-content">
+      <div class="success-ring-burst">💍</div>
+      <h1 class="success-title">Thanks for saying <span class="success-yes">YES!</span> ❤️💍</h1>
+      <p class="success-subtitle">You are best part of my life.</p>
+      <div class="success-hearts-row">
+        <span>❤️</span><span>💕</span><span>💍</span><span>💕</span><span>❤️</span>
+      </div>
+      <button class="btn-replay" id="replayBtn">Relive the Moment ↺</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
